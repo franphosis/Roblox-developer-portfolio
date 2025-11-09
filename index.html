@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>franphosisDev</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Luckiest+Guy&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body class="bg-black text-white font-[DynaPuff]">
+  
+  <div class="fixed inset-0 -z-10 w-full min-h-screen bg-slate-950">
+     <div class="absolute inset-0 bg-gray-950"> 
+      <div class="absolute inset-0 opacity-[0.05]" style="background-image:
+        linear-gradient(135deg, #000 0px, transparent 1px),
+        linear-gradient(45deg, #000 0px, transparent 1px)
+        ;background-size:16px 16px">
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-br from-gray-900 via-black to-gray-950"></div>
+    </div>
+  </div>
+
+<!--- Header Section --->
+<!--Navbar-->
+<nav class="bg-black border border-gray-950 fixed top-0 w-full z-50 ">
+  <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+    <a href="#" class="flex items-center space-x-3 rtl:space-x-reverse">
+        <!-- <img src="https://flowbite.com/docs/images/logo.svg" class="h-8" alt="Flowbite Logo" /> -->
+        <span class="self-center text-2xl font-semibold whitespace-nowrap text-blue-600">FranphosisDev</span>
+    </a>
+    <button id="menu-button" data-collapse-toggle="navbar-dropdown" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center cursor-pointer text-sm text-gray-500 md:hidden hover:bg-gray-100 dark:text-gray-400 dark:hover:bg-gray-200 dark:hover:rounded-lg dark:focus:ring-gray-600" aria-controls="navbar-dropdown" aria-expanded="false">
+          <svg id="icon-open" class="w-5 h-5 block" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
+            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 1h15M1 7h15M1 13h15"/>
+          </svg>
+          <svg id="icon-close" class="w-5 h-5 hidden" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none">
+            <path d="M6 18L18 6M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+    </button>
+    <div class="hidden w-full md:block md:w-auto" id="navbar-dropdown">
+      <ul id="mobile-menu" class="flex flex-col font-medium p-4 md:p-0 mt-4 border border-gray-100 rounded-lg bg-gray-50 md:space-x-8 md:flex-row md:mt-0 md:border-0 md:bg-black dark:bg-black md:dark:bg-black dark:border-gray-700">
+        <li>
+          <a href="#home" class="block py-2 px-3 text-white rounded-sm hover:bg-gray-800 focus:bg-gray-200 hover:text-blue-600 transition-all duration-300 md:hover:bg-transparent md:border-0 md:p-0" aria-current="page" data-target="home">Home</a>
+        </li>
+        <li>
+          <a href="#projects" class="block py-2 px-3 text-white rounded-sm hover:bg-gray-800 focus:bg-gray-200 hover:text-blue-600 transition-all duration-300 md:hover:bg-transparent md:border-0 md:p-0" data-target="projects">Projects</a>
+        </li>
+        <li>
+          <a href="#skills" class="block py-2 px-3 text-white rounded-sm hover:bg-gray-800 focus:bg-gray-200 hover:text-blue-600 transition-all duration-300 md:hover:bg-transparent md:border-0 md:p-0" data-target="skills">Skills</a>
+        </li>
+        <li>
+          <a href="#testimonials" class="block py-2 px-3 text-white rounded-sm hover:bg-gray-800 focus:bg-gray-200 hover:text-blue-600 transition-all duration-300 md:hover:bg-transparent md:border-0 md:p-0" data-target="testimonials">Reviews</a>
+        </li>
+        <li>
+          <a href="#faqs" class="block py-2 px-3 text-white rounded-sm hover:bg-gray-800 focus:bg-gray-200 hover:text-blue-600 transition-all duration-300 md:hover:bg-transparent md:border-0 md:p-0" data-target="faqs">Pricing & TOS</a>
+        </li>
+        <li>
+          <a href="#contact" class="block py-2 px-3 text-white rounded-sm hover:bg-gray-800 focus:bg-gray-200 hover:text-blue-600 transition-all duration-300 md:hover:bg-transparent md:border-0 md:p-0" data-target="contact">Contact me</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+
+<!-- Hero Section -->
+<section class="mt-8 mb-50 flex w-full flex-col items-center scroll-mt-[60px] sm:mt-24" id="home">
+  <a class="mx-auto flex max-w-fit items-center justify-center rounded-full bg-blue-600 px-6 py-2 transition-all hover:bg-blue-700 mt-20 md:mt-8" target="_blank" href="https://www.tiktok.com/@phosiswebsites">
+    <!-- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 248 204" class="h-5 w-5 text-[#1d9bf0]">
+      <path fill="currentColor"
+      d="M221.95 51.29c.15 2.17.15 4.34.15 6.53 0 66.73-50.8 143.69-143.69 143.69v-.04c-27.44.04-54.31-7.82-77.41-22.64 3.99.48 8 .72 12.02.73 22.74.02 44.83-7.61 62.72-21.66-21.61-.41-40.56-14.5-47.18-35.07 7.57 1.46 15.37 1.16 22.8-.87-23.56-4.76-40.51-25.46-40.51-49.5v-.64c7.02 3.91 14.88 6.08 22.92 6.32C11.58 63.31 4.74 33.79 18.14 10.71c25.64 31.55 63.47 50.73 104.08 52.76-4.07-17.54 1.49-35.92 14.61-48.25 20.34-19.12 52.33-18.14 71.45 2.19 11.31-2.23 22.15-6.38 32.07-12.26-3.77 11.69-11.66 21.62-22.2 27.93 10.01-1.18 19.79-3.86 29-7.95-6.78 10.16-15.32 19.01-25.20 26.16z">
+    </path>
+  </svg> -->
+    <p class="text-sm font-semibold text-black">Available for New Projects</p>
+  </a>
+  <h1 class="mt-8 max-w-sm text-white text-center text-4xl font-extrabold sm:max-w-4xl sm:text-6xl">Hey there! I'm <span class="text-blue-600" id="frph">FranphosisDev</span>, a Roblox Developer :)</h1>
+  <p class="mt-8 max-w-2xl text-center text-lg leading-relaxed text-gray-500">I am a professional scripter with 30+ Completed Commissions and 2+ Years Experience, I have worked with multiple developers throughout my journey on roblox.</p>
+  <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
+    <a href="#projects" class="border-2 border-blue-600 bg-blue-600 text-black px-8 py-3 rounded-full font-semibold hover:scale-105 transition-all duration-300">View My Work</a>
+    <a href="#contact" class="border-2 border-white px-8 py-3 rounded-full font-semibold hover:scale-105 transition-all duration-300">Get In Touch</a>
+  </div>
+</section>
+
+
+
+<!-- Latest Projects Section -->
+<section class="mx-auto w-[80%] scroll-mt-[85px] mb-20" id="projects">
+  <h3 class="text-white text-5xl pb-2 text-center">My work</h3>
+  <p class="text-white text-2xl text-center">Check out our latest projects</p>
+  <div class="grid grid-cols-1 grid-rows-4 gap-5">
+    <div>
+      <img class="rounded-3xl mb-15 mt-10 mx-auto" src="./assets/brainrotproject.png" alt="">
+    </div>
+    <div>
+      <img class="rounded-3xl mb-15 mx-auto" src="./assets/brainrotproject1.png" alt="">
+    </div>
+    <div>
+      <img class="rounded-3xl mb-15 mx-auto" src="./assets/brainrotproject2.png" alt="">
+    </div>
+    <div>
+      <img class="rounded-3xl mb-15 mx-auto" src="./assets/brainrotproject3.png" alt="">
+    </div>
+  </div>
+</section>
+
+
+
+<!--Skills Section-->
+<section class="mb-40 scroll-mt-[85px]" id="skills">
+  <h3 class="text-white text-5xl text-center font-bold">Skills</h3>
+  <p class="text-white text-2xl text-center">Check out my skills</p>
+  <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 p-6 bg-black shadow-xl mx-auto w-[80%] mt-10 rounded-3xl">
+    <div class="flex flex-col items-center justify-center mx-auto bg-neutral-900 rounded-2xl mb-5 p-5 w-40 h-40 border-solid border border-zinc-800 shadow-md transition-transform hover:scale-105">
+    <svg class="mb-3" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="277.625" height="277.625" viewBox="0,0,277.625,277.625"><g transform="translate(-101.1875,-41.1875)"><g stroke="none" stroke-miterlimit="10"><path d="M141.20552,318.8125c-22.10135,0 -40.01802,-17.91667 -40.01802,-40.01802v-197.58896c0,-22.10135 17.91667,-40.01802 40.01802,-40.01802h197.58896c22.10135,0 40.01802,17.91667 40.01802,40.01802v197.58896c0,22.10135 -17.91667,40.01802 -40.01802,40.01802z" fill="#06001b" stroke-width="0"/><g fill="#ffffff" stroke-width="1"><path d="M330.43146,128.41886l-14.59683,54.44041l-96.72327,-25.92155l-6.80239,25.36622l-54.46006,-14.57705l21.39927,-79.82579z"/><path d="M256.85246,185.18005l54.45983,14.59683l-21.39921,79.82544l-151.18275,-40.51778l14.59671,-54.45983l96.72304,25.92095z"/></g></g></g></svg>  
+    <p class="text-white text-xl text-center font-semibold">Roblox Studio</p></div>
+    <div class="flex flex-col items-center justify-center mx-auto bg-neutral-900 rounded-2xl mb-5 p-8 w-40 h-40 border-solid border border-zinc-800 shadow-md transition-transform hover:scale-105">
+    <svg class="mb-3" fill="#ffffff" viewBox="0 0 32 32" version="1.1" xmlns="http://www.w3.org/2000/svg"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <title>lua</title> <path d="M24.348 21.062v0.65c-0.176 0.057-0.378 0.090-0.587 0.092h-0.001c-0.432-0.001-0.794-0.302-0.887-0.706l-0.001-0.006c-0.462 0.489-1.114 0.795-1.838 0.796h-0c-1.096 0-1.777-0.579-1.777-1.56-0.001-0.018-0.001-0.039-0.001-0.061 0-0.617 0.392-1.142 0.941-1.34l0.010-0.003c0.513-0.182 1.106-0.301 1.722-0.329l0.014-0c0.681-0.082 0.898-0.239 0.898-0.6v-0.227c0-0.515-0.435-0.806-1.208-0.806-0.806 0-1.196 0.3-1.27 0.962h-0.866c0.051-1.25 0.857-1.755 2.167-1.755 1.332 0 2.033 0.515 2.033 1.477v3.014c0 0.269 0.166 0.422 0.466 0.422 0.067-0.001 0.131-0.009 0.193-0.022l-0.007 0.001zM17.391 11.245c0-0 0-0 0-0.001 0-1.855 1.504-3.36 3.36-3.36s3.36 1.504 3.36 3.36c0 1.855-1.504 3.359-3.359 3.36h-0c-1.855-0.001-3.359-1.504-3.36-3.359v-0zM18.053 21.733h-0.774v-0.837c-0.353 0.598-0.993 0.993-1.726 0.993-0.028 0-0.057-0.001-0.085-0.002l0.004 0c-1.053 0-1.724-0.579-1.724-1.477v-4.087h0.857v3.749c-0.001 0.015-0.001 0.033-0.001 0.050 0 0.562 0.455 1.017 1.017 1.017 0.035 0 0.070-0.002 0.105-0.005l-0.004 0c0.899 0 1.476-0.722 1.476-1.826v-2.985h0.857v5.411zM12.892 21.733h-4.676v-7.527h0.961v6.681h3.716v0.846zM16 4.526c-6.336 0-11.472 5.136-11.472 11.472s5.136 11.472 11.472 11.472c6.336 0 11.472-5.136 11.472-11.472v0c0-0 0-0.001 0-0.001 0-6.335-5.136-11.471-11.471-11.471-0 0-0.001 0-0.001 0h0zM20.154 20.308c0 0.589 0.392 0.825 1.065 0.825 0.051 0.006 0.11 0.010 0.17 0.010 0.743 0 1.357-0.554 1.45-1.272l0.001-0.007v-0.806c-0.407 0.168-0.88 0.276-1.374 0.3l-0.010 0c-0.918 0.136-1.302 0.382-1.302 0.951zM27.472 1.165c-0 0-0 0-0 0-1.856 0-3.36 1.504-3.36 3.36s1.504 3.36 3.36 3.36c1.856 0 3.36-1.504 3.36-3.36 0-0.619-0.167-1.198-0.459-1.696l0.009 0.016c-0.592-1.011-1.673-1.68-2.91-1.68v0zM19.055 30.34l0.074 0.337c0.425-0.092 0.85-0.202 1.267-0.332l-0.102-0.327c-0.406 0.124-0.824 0.231-1.238 0.322zM4.857 26.048c0.291 0.322 0.6 0.637 0.917 0.932l0.235-0.251c-0.311-0.287-0.612-0.596-0.896-0.911zM8.965 29.251c0.384 0.202 0.781 0.392 1.182 0.561l0.134-0.317c-0.391-0.166-0.78-0.349-1.155-0.549zM16.521 30.652l0.011 0.344c0.435-0.017 0.873-0.051 1.306-0.105l-0.044-0.339c-0.42 0.051-0.85 0.085-1.273 0.1zM6.769 27.83c0.342 0.266 0.702 0.522 1.067 0.756l0.186-0.287c-0.356-0.23-0.706-0.481-1.041-0.74zM22.656 29.057c-0.379 0.192-0.766 0.371-1.157 0.53l0.13 0.32c0.397-0.164 0.799-0.344 1.183-0.542l0.005-0.003-0.154-0.307zM13.919 30.857c0.431 0.061 0.87 0.102 1.303 0.127l0.018-0.344c-0.424-0.022-0.852-0.064-1.273-0.122zM11.371 30.268c0.414 0.134 0.837 0.251 1.261 0.349l0.077-0.335c-0.414-0.095-0.829-0.21-1.232-0.341zM29.062 9.342c0.192 0.379 0.371 0.771 0.53 1.165l0.32-0.13c-0.164-0.402-0.346-0.804-0.545-1.191zM29.941 20.525l0.33 0.107c0.134-0.415 0.251-0.837 0.349-1.262l-0.335-0.079c-0.096 0.416-0.211 0.831-0.344 1.233zM30.517 18.036l0.341 0.049c0.061-0.432 0.102-0.869 0.127-1.303l-0.344-0.018c-0.022 0.422-0.064 0.852-0.125 1.272zM28.945 22.878l0.305 0.161c0.202-0.384 0.392-0.781 0.561-1.181l-0.317-0.134q-0.248 0.589-0.549 1.153zM25.816 26.891l0.23 0.254c0.322-0.287 0.637-0.599 0.932-0.915l-0.251-0.235c-0.288 0.31-0.596 0.61-0.911 0.896zM27.557 25.021l0.271 0.212c0.269-0.341 0.522-0.701 0.759-1.067l-0.287-0.185c-0.233 0.356-0.481 0.705-0.742 1.040zM23.777 28.425l0.181 0.292c0.369-0.232 0.732-0.481 1.078-0.742l-0.205-0.274c-0.34 0.255-0.696 0.5-1.055 0.724zM2.183 10.149l0.316 0.134c0.165-0.391 0.35-0.781 0.549-1.155l-0.304-0.16c-0.204 0.384-0.392 0.781-0.561 1.181zM3.405 7.839l0.289 0.187c0.231-0.356 0.48-0.707 0.74-1.042l-0.271-0.212c-0.266 0.345-0.521 0.704-0.757 1.067zM12.931 1.663l-0.072-0.337c-0.425 0.090-0.851 0.2-1.267 0.33l0.101 0.327c0.406-0.124 0.824-0.231 1.238-0.32zM18.067 1.136c-0.432-0.059-0.87-0.1-1.303-0.122l-0.017 0.341c0.424 0.022 0.854 0.064 1.273 0.122zM30.655 15.485l0.344-0.012q-0.022-0.655-0.102-1.306l-0.341 0.041c0.051 0.422 0.085 0.852 0.1 1.277zM9.344 2.935c0.372-0.187 0.757-0.364 1.145-0.522l-0.13-0.317c-0.396 0.159-0.79 0.34-1.171 0.535l-0.019 0.010 0.156 0.305zM20.615 1.719c-0.415-0.131-0.837-0.249-1.262-0.346l-0.079 0.335c0.415 0.095 0.83 0.21 1.235 0.341zM23.024 2.74c-0.386-0.205-0.784-0.392-1.183-0.561l-0.134 0.315c0.392 0.166 0.781 0.351 1.157 0.549zM30.022 11.709c0.125 0.407 0.232 0.825 0.32 1.24l0.337-0.074c-0.090-0.425-0.2-0.852-0.327-1.267zM15.466 1.348l-0.012-0.344c-0.435 0.015-0.873 0.049-1.305 0.102l0.042 0.341c0.422-0.051 0.85-0.085 1.275-0.1zM1.324 19.132c0.091 0.425 0.202 0.852 0.33 1.267l0.329-0.1c-0.125-0.407-0.234-0.822-0.322-1.237zM1.347 16.525l-0.344 0.012c0.015 0.435 0.050 0.873 0.104 1.303l0.341-0.041c-0.053-0.42-0.086-0.85-0.101-1.275zM1.377 12.637l0.336 0.079c0.095-0.415 0.21-0.83 0.34-1.232l-0.326-0.109c-0.135 0.415-0.252 0.84-0.35 1.262zM2.413 21.501l-0.319 0.13c0.161 0.397 0.342 0.794 0.539 1.178l0.006 0.012 0.306-0.156-0.006-0.012c-0.191-0.376-0.369-0.764-0.526-1.152zM3.284 23.959c0.231 0.371 0.48 0.732 0.741 1.078l0.275-0.205c-0.256-0.339-0.499-0.694-0.725-1.055zM8.213 3.577l-0.182-0.294c-0.37 0.232-0.732 0.481-1.078 0.742l0.207 0.274c0.337-0.254 0.692-0.499 1.053-0.722zM6.173 5.114l-0.23-0.256c-0.322 0.29-0.636 0.6-0.932 0.917l0.252 0.235c0.289-0.31 0.595-0.612 0.91-0.896zM1.479 13.972l-0.34-0.046c-0.060 0.43-0.102 0.869-0.126 1.301l0.344 0.020c0.022-0.425 0.064-0.852 0.122-1.275z"></path> </g></svg>
+    <p class="text-white text-xl font-semibold">Lua</p></div>
+    <div class="flex flex-col items-center justify-center mx-auto bg-neutral-900 rounded-2xl mb-5 p-8 w-40 h-40 border-solid border border-zinc-800 shadow-md transition-transform hover:scale-105">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/3/38/HTML5_Badge.svg" alt="HTML" class="w-12 mb-3">
+    <p class="text-white text-lg font-semibold">HTML</p></div>
+    <div class="flex flex-col items-center justify-center mx-auto bg-neutral-900 rounded-2xl mb-5 p-8 w-40 h-40 border-solid border border-zinc-800 shadow-md transition-transform hover:scale-105">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/62/CSS3_logo.svg" alt="CSS" class="w-12 mb-3">
+    <p class="text-white text-lg font-semibold">CSS</p></div>
+</div>
+</section>
+
+
+
+<!-- Testimonials Section -->
+<section class="w-full m-auto mb-40 scroll-mt-[85px]" id="testimonials">
+  <h3 class="text-4xl text-center font-bold">Testimonials</h3>
+  <p class="text-2xl text-center">Brand Brilliance: Elevating Your Logo with Marquee Mastery</p>
+
+  <div class="grid grid-cols-1 grid-rows-4 gap-6 lg:grid-cols-2 m-5">
+
+    <div class="max-w-lg bg-black border border-solid border-blue-950 mx-auto">
+      <div class="flex space-x-1 text-white mb-6 pl-6 pt-6">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.13 3.478a1 1 0 00.95.69h3.662c.969 0 1.371 1.24.588 1.81l-2.962 2.155a1 1 0 00-.364 1.118l1.13 3.478c.3.921-.755 1.688-1.54 1.118l-2.962-2.155a1 1 0 00-1.175 0l-2.962 2.155c-.784.57-1.838-.197-1.539-1.118l1.13-3.478a1 1 0 00-.364-1.118L2.72 8.905c-.783-.57-.38-1.81.588-1.81h3.662a1 1 0 00.95-.69l1.13-3.478z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.13 3.478a1 1 0 00.95.69h3.662c.969 0 1.371 1.24.588 1.81l-2.962 2.155a1 1 0 00-.364 1.118l1.13 3.478c.3.921-.755 1.688-1.54 1.118l-2.962-2.155a1 1 0 00-1.175 0l-2.962 2.155c-.784.57-1.838-.197-1.539-1.118l1.13-3.478a1 1 0 00-.364-1.118L2.72 8.905c-.783-.57-.38-1.81.588-1.81h3.662a1 1 0 00.95-.69l1.13-3.478z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.13 3.478a1 1 0 00.95.69h3.662c.969 0 1.371 1.24.588 1.81l-2.962 2.155a1 1 0 00-.364 1.118l1.13 3.478c.3.921-.755 1.688-1.54 1.118l-2.962-2.155a1 1 0 00-1.175 0l-2.962 2.155c-.784.57-1.838-.197-1.539-1.118l1.13-3.478a1 1 0 00-.364-1.118L2.72 8.905c-.783-.57-.38-1.81.588-1.81h3.662a1 1 0 00.95-.69l1.13-3.478z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.13 3.478a1 1 0 00.95.69h3.662c.969 0 1.371 1.24.588 1.81l-2.962 2.155a1 1 0 00-.364 1.118l1.13 3.478c.3.921-.755 1.688-1.54 1.118l-2.962-2.155a1 1 0 00-1.175 0l-2.962 2.155c-.784.57-1.838-.197-1.539-1.118l1.13-3.478a1 1 0 00-.364-1.118L2.72 8.905c-.783-.57-.38-1.81.588-1.81h3.662a1 1 0 00.95-.69l1.13-3.478z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.13 3.478a1 1 0 00.95.69h3.662c.969 0 1.371 1.24.588 1.81l-2.962 2.155a1 1 0 00-.364 1.118l1.13 3.478c.3.921-.755 1.688-1.54 1.118l-2.962-2.155a1 1 0 00-1.175 0l-2.962 2.155c-.784.57-1.838-.197-1.539-1.118l1.13-3.478a1 1 0 00-.364-1.118L2.72 8.905c-.783-.57-.38-1.81.588-1.81h3.662a1 1 0 00.95-.69l1.13-3.478z"/></svg>
+      </div>
+      <p class="text-lg leading-relaxed font-medium mb-6 pl-6 pr-6">
+        “FranphosisDev is an exceptional developer! Their attention to detail and creativity is unmatched.”
+      </p>
+      <div class="flex items-center gap-3 pl-6 mb-4">
+        <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="avatar" class="w-10 h-10 rounded-full object-cover">
+        <div>
+          <p class="font-semibold text-white">Happy Client</p>
+          <p class="text-sm text-gray-400">Commissioner</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="max-w-lg bg-black border border-solid border-blue-950 mx-auto">
+      <div class="flex space-x-1 text-white mb-6 pl-6 pt-6">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.13 3.478a1 1 0 00.95.69h3.662c.969 0 1.371 1.24.588 1.81l-2.962 2.155a1 1 0 00-.364 1.118l1.13 3.478c.3.921-.755 1.688-1.54 1.118l-2.962-2.155a1 1 0 00-1.175 0l-2.962 2.155c-.784.57-1.838-.197-1.539-1.118l1.13-3.478a1 1 0 00-.364-1.118L2.72 8.905c-.783-.57-.38-1.81.588-1.81h3.662a1 1 0 00.95-.69l1.13-3.478z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.13 3.478a1 1 0 00.95.69h3.662c.969 0 1.371 1.24.588 1.81l-2.962 2.155a1 1 0 00-.364 1.118l1.13 3.478c.3.921-.755 1.688-1.54 1.118l-2.962-2.155a1 1 0 00-1.175 0l-2.962 2.155c-.784.57-1.838-.197-1.539-1.118l1.13-3.478a1 1 0 00-.364-1.118L2.72 8.905c-.783-.57-.38-1.81.588-1.81h3.662a1 1 0 00.95-.69l1.13-3.478z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.13 3.478a1 1 0 00.95.69h3.662c.969 0 1.371 1.24.588 1.81l-2.962 2.155a1 1 0 00-.364 1.118l1.13 3.478c.3.921-.755 1.688-1.54 1.118l-2.962-2.155a1 1 0 00-1.175 0l-2.962 2.155c-.784.57-1.838-.197-1.539-1.118l1.13-3.478a1 1 0 00-.364-1.118L2.72 8.905c-.783-.57-.38-1.81.588-1.81h3.662a1 1 0 00.95-.69l1.13-3.478z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.13 3.478a1 1 0 00.95.69h3.662c.969 0 1.371 1.24.588 1.81l-2.962 2.155a1 1 0 00-.364 1.118l1.13 3.478c.3.921-.755 1.688-1.54 1.118l-2.962-2.155a1 1 0 00-1.175 0l-2.962 2.155c-.784.57-1.838-.197-1.539-1.118l1.13-3.478a1 1 0 00-.364-1.118L2.72 8.905c-.783-.57-.38-1.81.588-1.81h3.662a1 1 0 00.95-.69l1.13-3.478z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.13 3.478a1 1 0 00.95.69h3.662c.969 0 1.371 1.24.588 1.81l-2.962 2.155a1 1 0 00-.364 1.118l1.13 3.478c.3.921-.755 1.688-1.54 1.118l-2.962-2.155a1 1 0 00-1.175 0l-2.962 2.155c-.784.57-1.838-.197-1.539-1.118l1.13-3.478a1 1 0 00-.364-1.118L2.72 8.905c-.783-.57-.38-1.81.588-1.81h3.662a1 1 0 00.95-.69l1.13-3.478z"/></svg>
+      </div>
+      <p class="text-lg leading-relaxed font-medium mb-6 pl-6 pr-6">
+        “Working with FranphosisDev was a pleasure. They delivered high-quality work on time and exceeded our expectations.”
+      </p>
+      <div class="flex items-center gap-3 pl-6 mb-4">
+        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="avatar" class="w-10 h-10 rounded-full object-cover">
+        <div>
+          <p class="font-semibold text-white">Satisfied Customer</p>
+          <p class="text-sm text-gray-400">Commissioner</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="w-full bg-black border border-solid border-blue-950 mx-auto md:max-w-lg">
+      <div class="flex space-x-1 text-white mb-6 pl-6 pt-6">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.13 3.478a1 1 0 00.95.69h3.662c.969 0 1.371 1.24.588 1.81l-2.962 2.155a1 1 0 00-.364 1.118l1.13 3.478c.3.921-.755 1.688-1.54 1.118l-2.962-2.155a1 1 0 00-1.175 0l-2.962 2.155c-.784.57-1.838-.197-1.539-1.118l1.13-3.478a1 1 0 00-.364-1.118L2.72 8.905c-.783-.57-.38-1.81.588-1.81h3.662a1 1 0 00.95-.69l1.13-3.478z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.13 3.478a1 1 0 00.95.69h3.662c.969 0 1.371 1.24.588 1.81l-2.962 2.155a1 1 0 00-.364 1.118l1.13 3.478c.3.921-.755 1.688-1.54 1.118l-2.962-2.155a1 1 0 00-1.175 0l-2.962 2.155c-.784.57-1.838-.197-1.539-1.118l1.13-3.478a1 1 0 00-.364-1.118L2.72 8.905c-.783-.57-.38-1.81.588-1.81h3.662a1 1 0 00.95-.69l1.13-3.478z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.13 3.478a1 1 0 00.95.69h3.662c.969 0 1.371 1.24.588 1.81l-2.962 2.155a1 1 0 00-.364 1.118l1.13 3.478c.3.921-.755 1.688-1.54 1.118l-2.962-2.155a1 1 0 00-1.175 0l-2.962 2.155c-.784.57-1.838-.197-1.539-1.118l1.13-3.478a1 1 0 00-.364-1.118L2.72 8.905c-.783-.57-.38-1.81.588-1.81h3.662a1 1 0 00.95-.69l1.13-3.478z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.13 3.478a1 1 0 00.95.69h3.662c.969 0 1.371 1.24.588 1.81l-2.962 2.155a1 1 0 00-.364 1.118l1.13 3.478c.3.921-.755 1.688-1.54 1.118l-2.962-2.155a1 1 0 00-1.175 0l-2.962 2.155c-.784.57-1.838-.197-1.539-1.118l1.13-3.478a1 1 0 00-.364-1.118L2.72 8.905c-.783-.57-.38-1.81.588-1.81h3.662a1 1 0 00.95-.69l1.13-3.478z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.13 3.478a1 1 0 00.95.69h3.662c.969 0 1.371 1.24.588 1.81l-2.962 2.155a1 1 0 00-.364 1.118l1.13 3.478c.3.921-.755 1.688-1.54 1.118l-2.962-2.155a1 1 0 00-1.175 0l-2.962 2.155c-.784.57-1.838-.197-1.539-1.118l1.13-3.478a1 1 0 00-.364-1.118L2.72 8.905c-.783-.57-.38-1.81.588-1.81h3.662a1 1 0 00.95-.69l1.13-3.478z"/></svg>
+      </div>
+      <p class="text-lg leading-relaxed mb-6 pl-6 pr-6">
+        “Nice work.”
+      </p>
+      <div class="flex items-center gap-3 pl-6 mb-4">
+        <img src="https://randomuser.me/api/portraits/women/46.jpg" alt="avatar" class="w-10 h-10 rounded-full object-cover">
+        <div>
+          <p class="font-semibold text-white">Happy Client</p>
+          <p class="text-sm text-gray-400">Commissioner</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="max-w-lg bg-black border border-solid border-blue-950 mx-auto">
+      <div class="flex space-x-1 text-white mb-6 pl-6 pt-6">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.13 3.478a1 1 0 00.95.69h3.662c.969 0 1.371 1.24.588 1.81l-2.962 2.155a1 1 0 00-.364 1.118l1.13 3.478c.3.921-.755 1.688-1.54 1.118l-2.962-2.155a1 1 0 00-1.175 0l-2.962 2.155c-.784.57-1.838-.197-1.539-1.118l1.13-3.478a1 1 0 00-.364-1.118L2.72 8.905c-.783-.57-.38-1.81.588-1.81h3.662a1 1 0 00.95-.69l1.13-3.478z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.13 3.478a1 1 0 00.95.69h3.662c.969 0 1.371 1.24.588 1.81l-2.962 2.155a1 1 0 00-.364 1.118l1.13 3.478c.3.921-.755 1.688-1.54 1.118l-2.962-2.155a1 1 0 00-1.175 0l-2.962 2.155c-.784.57-1.838-.197-1.539-1.118l1.13-3.478a1 1 0 00-.364-1.118L2.72 8.905c-.783-.57-.38-1.81.588-1.81h3.662a1 1 0 00.95-.69l1.13-3.478z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.13 3.478a1 1 0 00.95.69h3.662c.969 0 1.371 1.24.588 1.81l-2.962 2.155a1 1 0 00-.364 1.118l1.13 3.478c.3.921-.755 1.688-1.54 1.118l-2.962-2.155a1 1 0 00-1.175 0l-2.962 2.155c-.784.57-1.838-.197-1.539-1.118l1.13-3.478a1 1 0 00-.364-1.118L2.72 8.905c-.783-.57-.38-1.81.588-1.81h3.662a1 1 0 00.95-.69l1.13-3.478z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.13 3.478a1 1 0 00.95.69h3.662c.969 0 1.371 1.24.588 1.81l-2.962 2.155a1 1 0 00-.364 1.118l1.13 3.478c.3.921-.755 1.688-1.54 1.118l-2.962-2.155a1 1 0 00-1.175 0l-2.962 2.155c-.784.57-1.838-.197-1.539-1.118l1.13-3.478a1 1 0 00-.364-1.118L2.72 8.905c-.783-.57-.38-1.81.588-1.81h3.662a1 1 0 00.95-.69l1.13-3.478z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.13 3.478a1 1 0 00.95.69h3.662c.969 0 1.371 1.24.588 1.81l-2.962 2.155a1 1 0 00-.364 1.118l1.13 3.478c.3.921-.755 1.688-1.54 1.118l-2.962-2.155a1 1 0 00-1.175 0l-2.962 2.155c-.784.57-1.838-.197-1.539-1.118l1.13-3.478a1 1 0 00-.364-1.118L2.72 8.905c-.783-.57-.38-1.81.588-1.81h3.662a1 1 0 00.95-.69l1.13-3.478z"/></svg>
+      </div>
+      <p class="text-lg leading-relaxed font-medium mb-6 pl-6 pr-6">
+        “One of the most talented developers I've ever worked with. The communication and quality were top-notch”
+      </p>
+      <div class="flex items-center gap-3 pl-6 mb-4">
+        <img src="https://randomuser.me/api/portraits/men/47.jpg" alt="avatar" class="w-10 h-10 rounded-full object-cover">
+        <div>
+          <p class="font-semibold text-white">Satisfied Customer</p>
+          <p class="text-sm text-gray-400">Commissioner</p>
+        </div>
+      </div>
+    </div>
+    
+  </div>
+</section>
+
+
+
+<!--FAQs Section-->
+  <div class="w-full max-w-2xl m-auto mb-40 p-4 scroll-mt-[85px]" id="faqs">
+    <h3 class="text-4xl font-bold mb-6 text-center">Frequently asked questions</h3>
+
+    <div class="space-y-3">
+      <!-- Pregunta 1 -->
+      <div class="border-b border-gray-700">
+        <button
+          class="w-full flex justify-between items-center py-4 text-left font-medium focus:outline-none"
+          onclick="toggleFAQ(1)">
+          <span class="pl-2">What payment methods do you accept?</span>
+          <svg id="icon-1" class="w-5 h-5 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+          </svg>
+        </button>
+        <div id="answer-1" class="hidden pb-4 text-gray-400">
+          <p>I take payments above $120 through Paypal f&f. I take direct bank transfers, wise and remitly.</p>
+        </div>
+      </div>
+
+      <!-- Pregunta 2 -->
+      <div class="border-b border-gray-700">
+        <button
+          class="w-full flex justify-between items-center py-4 text-left font-medium focus:outline-none"
+          onclick="toggleFAQ(2)">
+          <span class="pl-2">Do you require a deposit?</span>
+          <svg id="icon-2" class="w-5 h-5 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+          </svg>
+        </button>
+        <div id="answer-2" class="hidden pb-4 text-gray-400">
+          <p>Work begins only after 50% of the commission fee is paid upfront. The final product will be given only after full payment is received.</p>
+        </div>
+      </div>
+
+      <!-- Pregunta 3 -->
+      <div class="border-b border-gray-700">
+        <button
+          class="w-full flex justify-between items-center py-4 text-left font-medium focus:outline-none"
+          onclick="toggleFAQ(3)">
+          <span class="pl-2">How long does it take to complete a project?</span>
+          <svg id="icon-3" class="w-5 h-5 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+          </svg>
+        </button>
+        <div id="answer-3" class="hidden pb-4 text-gray-400">
+          <p>It depends on the complexity — small systems can take a few days, while full games may take weeks or more.</p>
+        </div>
+      </div>
+
+      <!-- Pregunta 4 -->
+      <div class="border-b border-gray-700">
+        <button
+          class="w-full flex justify-between items-center py-4 text-left font-medium focus:outline-none"
+          onclick="toggleFAQ(4)">
+          <span class="pl-2">What kind of Roblox projects do you develop?</span>
+          <svg id="icon-4" class="w-5 h-5 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+          </svg>
+        </button>
+        <div id="answer-4" class="hidden pb-4 text-gray-400">
+          <p>I create everything from full simulator games to tycoons, obbies, and custom systems like leaderboards or inventory mechanics..</p>
+        </div>
+      </div>
+
+      <!-- Pregunta 5 -->
+      <div class="border-b border-gray-700">
+        <button
+          class="w-full flex justify-between items-center py-4 text-left font-medium focus:outline-none"
+          onclick="toggleFAQ(5)"
+        >
+          <span class="pl-3">Do you offer game optimization?</span>
+          <svg id="icon-4" class="w-5 h-5 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+          </svg>
+        </button>
+        <div id="answer-5" class="hidden pb-4 text-gray-400">
+          <p>Absolutely — I can improve performance, reduce lag, and clean up unnecessary scripts or assets.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+
+<!--Contact Section-->
+  <section class="mb-40 text-center px-6 z-10 " id="contact">
+    <h2 class="text-2xl sm:text-3xl md:text-4xl font-semibold mb-6">
+      Ready To Launch A New Project? <br class="hidden sm:block">
+      Contact Me To Get Started
+    </h2>
+
+    <a href="https://www.instagram.com/phosiswebsites/" target="_blank" class="inline-block bg-transparent border border-gray-400 rounded-full px-6 py-3 text-lg hover:bg-white hover:text-black hover:scale-105 transition ">
+      Contact Me
+    </a>
+
+    <div class="flex justify-center space-x-6 mt-8">
+      <div class="text-3xl transition-transform hover:scale-125">
+        <a href="https://twitter.com/franphosisDev" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
+      </div>
+      <div class="text-3xl transition-transform hover:scale-125">
+        <a href="https://www.instagram.com/phosiswebsites/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+      <div class="text-3xl transition-transform hover:scale-125">
+        <a href="https://www.tiktok.com/@phosiswebsites" target="_blank"><i class="fa-brands fa-tiktok"></i></a>
+      </div>
+    </div>
+  </section>
+
+
+
+<!-- Footer Section (social media links)-->
+<footer class="bg-black text-gray-400 text-center py-6 border-t border-gray-800">
+  <p class="text-sm p-2 sm:text-base">
+    All rights reserved © 2025 — Designed by 
+    <span class="text-white font-medium hover:text-gray-300 transition">franphosisDev</span>
+  </p>
+</footer>
+<script src="./index.js"></script>
+</body>
+</html>
